@@ -5373,7 +5373,7 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 
 <p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
 
-## Aktivierungsfunktionen im Bild
+## Aktivierungsfunktionen
 
 ![](figs/aktivierungsfunktionen.png)
 
