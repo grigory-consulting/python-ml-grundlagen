@@ -346,3 +346,50 @@
 .reveal table, .reveal .callout, .reveal blockquote { font-family:inherit; }
 .reveal blockquote { font-style:normal; }
 
+
+/* ===== Seminarblau, Stand GH-300 (22.10.2026): Kapitelzeile, Kicker, Ziffer, Serifen-Fließtext ===== */
+.reveal { font-family:'Source Serif 4',Georgia,serif; color:#24364d; }
+.reveal strong { font-weight:600; }
+.reveal li::marker { color:#2459a6; }
+.reveal :not(pre) > code { font-size:0.86em; }
+
+/* Kapitelzeile über dem Folientitel */
+.reveal .slides section p.eyebrow { font-family:'Geist Mono',ui-monospace,monospace; font-size:0.4em; font-weight:600;
+  letter-spacing:0.14em; text-transform:uppercase; color:#2459a6; opacity:0.75; margin:0 0 0.25em 0; line-height:1; text-align:left; }
+.reveal .slides section.smaller p.eyebrow { font-size:0.46em; }
+
+/* Folientitel: Haarlinie über die ganze Breite, Akzentstück links */
+.reveal .slides section h2 { position:relative; border-bottom:1px solid #b9c6d8; padding-bottom:0.22em; margin:0 0 0.3em 0; }
+.reveal .slides section h2::after { content:""; display:block; position:absolute; left:0; bottom:-2px; width:96px; height:3px;
+  margin:0; border-radius:0; background:#2459a6; }
+
+/* Kicker und große blasse Ziffer auf Titel- und Trennfolien */
+.reveal .slides section p.kicker { font-family:'Geist Mono',ui-monospace,monospace; font-size:0.5em; font-weight:600;
+  letter-spacing:0.16em; text-transform:uppercase; color:#2459a6; margin:0 0 0.6em 0; }
+.reveal .slides section .numeral { position:absolute; right:-0.02em; bottom:-0.32em; font-family:'Instrument Serif',Georgia,serif;
+  font-size:9em; line-height:1; color:#183b66; opacity:0.045; pointer-events:none; user-select:none; }
+
+/* Titelfolie linksbündig mit Akzentbalken */
+.reveal .slides section.titleslide > div[absolute="true"] { align-items:flex-start !important; justify-content:center !important; text-align:left; }
+.reveal .slides section.titleslide h1 { position:relative; font-size:3em; line-height:1.02; text-align:left; margin:0 0 0.3em 0; padding-bottom:0.22em; }
+.reveal .slides section.titleslide h1::after { content:""; position:absolute; left:0; bottom:0; width:120px; height:4px; background:#2459a6; }
+.reveal .slides section.titleslide h3 { font-size:1.45em; line-height:1.15; margin:0.2em 0 1.4em 0; text-align:left; }
+.reveal .slides section.titleslide p:not(.kicker) { padding-top:0.6em; border-top:1px solid #b9c6d8; color:#24364d; text-align:left; }
+
+/* Trennfolien (Navy) linksbündig */
+.reveal .slides section[data-background-color] > div[absolute="true"] { align-items:flex-start !important; justify-content:center !important; text-align:left; }
+.reveal .slides section[data-background-color] p.kicker { color:#8fb3e3; }
+.reveal .slides section[data-background-color] h1 { position:relative; color:#ffffff; font-size:2.6em; line-height:1.05; text-align:left;
+  margin:0 0 0.45em 0; padding-bottom:0.3em; max-width:16em; }
+.reveal .slides section[data-background-color] h1::after { content:""; position:absolute; left:0; bottom:0; width:96px; height:3px; background:#8fb3e3; }
+.reveal .slides section[data-background-color] p:not(.kicker) { color:#dbe6f5; max-width:26em; text-align:left; }
+.reveal .slides section[data-background-color] .numeral { color:#ffffff; opacity:0.08; font-size:13em; bottom:-0.3em; }
+
+/* Code und Tabellen */
+.reveal pre { background:#ffffff; border-left:3px solid #2459a6; }
+.reveal table { border-collapse:collapse; }
+.reveal table th { color:#183b66; font-weight:600; }
+.reveal table td { background:#ffffff; border-bottom:1px solid #dde5f0; }
+.reveal table tbody tr:nth-child(even) td { background:#f8fafd; }
+.reveal img { box-shadow:none; border-radius:6px; }
+.reveal .slide-number { color:#5a6b82; background:transparent; }

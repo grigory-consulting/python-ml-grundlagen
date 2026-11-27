@@ -10,6 +10,8 @@ css: python-ml.css
 ---
 
 <!-- .slide: class="titleslide" -->
+<p class="kicker">Seminar · Python und Machine Learning</p>
+
 # Python, Datenanalyse und Machine Learning
 ### Von der ersten Zeile Python bis zum eigenen ML-Workflow
 
@@ -54,11 +56,17 @@ Dr.-Ing. Grigory Devadze
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 1: Python-Grundlagen
+<p class="kicker">Teil 1</p>
+
+# Python-Grundlagen
+
+<div class="numeral">1</div>
 
 Die Sprachbausteine, die Sie für Datenanalyse und Machine Learning brauchen: Werte, Entscheidungen, Schleifen, Sammlungen und Funktionen.
 
 --
+
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -69,6 +77,8 @@ Die Sprachbausteine, die Sie für Datenanalyse und Machine Learning brauchen: We
 + Eigene Funktionen schreiben, Fehlermeldungen lesen und Module importieren <!-- .element: class="fragment" data-fragment-index="5" -->
 
 --
+
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
 
 ## Python im Überblick
 
@@ -82,6 +92,8 @@ Die Sprachbausteine, die Sie für Datenanalyse und Machine Learning brauchen: We
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Syntax und Einrückung
 
 ```python
@@ -111,6 +123,8 @@ print("Prüfung beendet")         # steht außerhalb, läuft immer
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Variablen und Zuweisung
 
 ```python
@@ -134,6 +148,8 @@ x, y, z = 1, 2, 3                 # mehrere Werte auf einmal
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Datentypen
 
 | Typ     | Bedeutung                 | Beispiel                     |
@@ -156,6 +172,8 @@ print(type(False), type(None))
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Typen umwandeln
 
 ```python
@@ -174,6 +192,8 @@ print(6.0 + 7)                    # -> 13.0  int und float gemischt: float
 + `int("abc")` führt zu einem `ValueError`: der Text enthält keine Zahl <!-- .element: class="fragment" data-fragment-index="3" -->
 
 --
+
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
 
 ## Arithmetische Operatoren
 
@@ -196,6 +216,8 @@ print(abs(-5), max(5, 9), min(5, 9))   # -> 5 9 5
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Division: `/`, `//` und `%`
 
 ```python
@@ -224,6 +246,8 @@ print(tage // 7, "Wochen und", tage % 7, "Tage")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Strings
 
 ```python
@@ -247,6 +271,8 @@ print("Erika" + " " + "Muster")     # -> Erika Muster
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## f-Strings
 
 ```python
@@ -271,6 +297,8 @@ print(f"Anteil: {0.256:.1%}")       # -> Anteil: 25.6%
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Ausgabe und Eingabe: `print` und `input`
 
 ```python
@@ -292,6 +320,8 @@ print(f"Hallo {name}, in {65 - alter} Jahren sind Sie 65.")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Vergleiche und logische Operatoren
 
 ```python
@@ -315,6 +345,8 @@ print(18 <= alter < 65)                    # -> True   Bereichsprüfung
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `if` und `else`
 
 ```python
@@ -338,6 +370,8 @@ if alter < 18:
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `if`, `elif`, `else`
 
 ```python
@@ -362,6 +396,8 @@ print(gruppe)     # -> 40 bis 64
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Truthiness: Wahrheitswert beliebiger Objekte
 
 ```python
@@ -387,6 +423,8 @@ print(bool(7), bool("x"), bool([0]))
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `for`-Schleife und `range`
 
 ```python
@@ -408,6 +446,8 @@ print(list(range(10, 0, -2)))   # -> [10, 8, 6, 4, 2]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `for` über Listen und Strings, `enumerate`
 
 ```python
@@ -434,6 +474,8 @@ for nr, stadt in enumerate(staedte, start=1):
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Kumulative Schleifen: summieren und zählen
 
 ```python
@@ -458,6 +500,8 @@ print("Mittel:", round(summe / len(leistungen), 2))   # -> Mittel: 222.58
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `while`-Schleife
 
 ```python
@@ -486,6 +530,8 @@ print(monate, "Monate gedeckt, Rest:", guthaben)
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## `break` und `continue`
 
 ```python
@@ -507,6 +553,8 @@ for plz in plz_liste:
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Listen
 
 ```python
@@ -531,6 +579,8 @@ print(matrix[1][2])        # -> 6
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Listen: Indexing und Slicing
 
 ```python
@@ -556,6 +606,8 @@ print(beitraege[::-1])   # -> [370, 355, 340, 325, 310]  umgekehrt
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Listen verändern
 
 ```python
@@ -588,6 +640,8 @@ print(staedte + ["Kiel", "Ulm"])
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Listen: wichtige Methoden
 
 | Aufruf                | Wirkung                                                  |
@@ -612,6 +666,8 @@ print(alter)               # -> [27, 27, 34, 51, 68]
 ```
 
 --
+
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
 
 ## Listen kopieren
 
@@ -639,6 +695,8 @@ print(d)     # -> [[1, 2], [3, 4]]           unabhängig
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Tupel
 
 ```python
@@ -662,6 +720,8 @@ versicherter[1] = 46
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Tupel entpacken
 
 ```python
@@ -688,6 +748,8 @@ print(tuple([1, 2, 3]), list((1, 2, 3)))   # -> (1, 2, 3) [1, 2, 3]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Sets
 
 ```python
@@ -710,6 +772,8 @@ leeres_set = set()           # {} wäre ein leeres Dict
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Mengenoperationen
 
 ```python
@@ -734,6 +798,8 @@ Anwendung: Welche Versichertennummern stehen in Datei A, fehlen aber in Datei B?
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Dictionaries
 
 ```python
@@ -759,6 +825,8 @@ print(versicherter)
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Dictionaries: sicher zugreifen mit `get`
 
 ```python
@@ -782,6 +850,8 @@ print(wert, beitrag)                     # -> 412.5 {}
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Dictionaries durchlaufen
 
 ```python
@@ -808,6 +878,8 @@ print(sum(anzahl.values()))     # -> 2750
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## List Comprehensions
 
 ```python
@@ -834,6 +906,8 @@ print([x * x for x in range(1, 6)])         # -> [1, 4, 9, 16, 25]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Dict Comprehensions
 
 ```python
@@ -858,6 +932,8 @@ print(umgedreht)  # -> {'Deutsch': 'deu', 'Englisch': 'eng'}
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Funktionen: `def` und `return`
 
 ```python
@@ -880,6 +956,8 @@ print(summe)                       # -> 9726.0
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Defaultwerte und Keyword-Argumente
 
 ```python
@@ -906,6 +984,8 @@ print(beitrag(zuschlag=25.0, einkommen=3000, satz=0.16))   # -> 505.0
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Mehrere Rückgabewerte, `*args` und `**kwargs`
 
 ```python
@@ -932,6 +1012,8 @@ info_ausgeben(alter=50, stadt="Wuppertal")
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Type Hints
 
 ```python
@@ -955,6 +1037,8 @@ print(isinstance(412.5, float))      # -> True   Typprüfung zur Laufzeit
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Fehlermeldungen lesen
 
 ```python
@@ -983,6 +1067,8 @@ TypeError: unsupported operand type(s) for +: 'float' and 'str'
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Häufige Fehlertypen
 
 | Fehlertyp             | Typische Ursache                                    | Beispiel                     |
@@ -1003,6 +1089,8 @@ TypeError: unsupported operand type(s) for +: 'float' and 'str'
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Fehler abfangen mit `try` und `except`
 
 ```python
@@ -1028,6 +1116,8 @@ print(betraege)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Module importieren
 
 ```python
@@ -1054,6 +1144,8 @@ print(rd.randint(0, 9))          # ganze Zufallszahl von 0 bis 9
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Objekte und Methoden: was `df.head()` bedeutet
 
 ```python
@@ -1084,6 +1176,8 @@ df.shape                       # Attribut ohne Klammern: (Zeilen, Spalten)
 
 --
 
+<p class="eyebrow">Teil 1 · Python-Grundlagen</p>
+
 ## Zusammenfassung
 
 + Fünf Grundtypen: `int`, `float`, `str`, `bool`, `None`. `/` liefert immer `float`, `//` und `%` rechnen ganzzahlig. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -1095,11 +1189,17 @@ df.shape                       # Attribut ohne Klammern: (Zeilen, Spalten)
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 2: NumPy und pandas
+<p class="kicker">Teil 2</p>
+
+# NumPy und pandas
+
+<div class="numeral">2</div>
 
 Mit Arrays rechnen und Tabellen auswerten: die beiden Bibliotheken, auf denen Datenanalyse in Python meist aufbaut.
 
 --
+
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -1110,6 +1210,8 @@ Mit Arrays rechnen und Tabellen auswerten: die beiden Bibliotheken, auf denen Da
 - Sie werten Tabellen mit `groupby` aus und verbinden zwei Tabellen mit `merge`
 
 --
+
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
 
 ## NumPy, pandas, matplotlib: wer macht was
 
@@ -1129,6 +1231,8 @@ Die Kürzel `np` und `pd` sind Konvention: Die Dokumentation und fast alle Beisp
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## ndarray anlegen, `shape` und `dtype`
 
 ```python
@@ -1151,6 +1255,8 @@ np.eye(3)               # 3x3 Einheitsmatrix
 
 --
 
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Rechnen mit ganzen Arrays
 
 ```python
@@ -1171,6 +1277,8 @@ np.sqrt(b)   # -> [2.   2.236 2.449]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Vektorisierung statt Schleife
 
 <div class="two-col">
@@ -1212,6 +1320,8 @@ Gleiches Ergebnis, eine Zeile, und die Rechnung läuft in kompiliertem Code stat
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Broadcasting
 
 NumPy rechnet auch mit Arrays **unterschiedlicher Form**, wenn sich die kleinere Form auf die größere „strecken" lässt.
@@ -1235,6 +1345,8 @@ m + v        # v wird auf jede Zeile angewendet
 
 --
 
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Indizierung und Slicing
 
 ```python
@@ -1256,6 +1368,8 @@ data[1:3, :2]    # -> [[4 5]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Boolean-Masken
 
 ```python
@@ -1277,6 +1391,8 @@ alter[(alter >= 18) & (alter < 65)]    # -> [34 19 45]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Aggregationen und `axis`
 
 ```python
@@ -1299,6 +1415,8 @@ data.mean(axis=0)     # -> [2.5 3.5 4.5]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Zufallszahlen mit `default_rng(42)`
 
 ```python
@@ -1320,6 +1438,8 @@ summen = wuerfe.sum(axis=1)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Matrixprodukt mit `@`
 
 ```python
@@ -1343,6 +1463,8 @@ Die inneren Dimensionen müssen übereinstimmen: `(3, 2) @ (2, 2)` ergibt `(3, 2
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## pandas: Series und DataFrame
 
 <div class="two-col">
@@ -1386,6 +1508,8 @@ df = pd.DataFrame({
 
 --
 
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## CSV-Datei einlesen
 
 ```python
@@ -1406,6 +1530,8 @@ df.sample(5, random_state=1)   # 5 zufällige Zeilen
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Überblick mit `info` und `describe`
 
 ```python
@@ -1432,6 +1558,8 @@ df.describe(include="all").T   # auch Textspalten, gedreht
 
 --
 
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Spalten auswählen
 
 ```python
@@ -1451,6 +1579,8 @@ klein = df[ ["vorname", "nachname", "geburtsdatum"] ].copy()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Zeilen und Spalten mit `loc` und `iloc`
 
 <div class="two-col">
@@ -1496,6 +1626,8 @@ Slices mit `iloc` schließen das Ende **aus**, wie bei Listen und NumPy.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Filtern mit Masken
 
 ```python
@@ -1518,6 +1650,8 @@ df[df["leistungsausgaben_eur"].between(1000, 2000)]
 Dieselben Regeln wie bei NumPy: `&`, `|`, `~` und jede Bedingung in Klammern.
 
 --
+
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
 
 ## Filtern mit `query`
 
@@ -1546,6 +1680,8 @@ df.query("bundesland in ['Berlin', 'Hamburg', 'Bremen']")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Neue Spalten berechnen
 
 ```python
@@ -1568,6 +1704,8 @@ df["senior"] = df["alter"] >= 65
 
 --
 
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Altersgruppen mit `pd.cut`
 
 ```python
@@ -1588,6 +1726,8 @@ df["altersgruppe"].value_counts()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## `apply`: eigene Funktion je Wert, sparsam einsetzen
 
 ```python
@@ -1619,6 +1759,8 @@ df["bmi_klasse"] = df["bmi"].apply(bmi_klasse)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Sortieren und Zählen
 
 ```python
@@ -1642,6 +1784,8 @@ df["beruf"].nunique()                       # Anzahl verschiedener Werte
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Gruppieren mit `groupby` und `agg`
 
 ```python
@@ -1666,6 +1810,8 @@ Das Muster hat drei Schritte: **aufteilen** (`groupby`), **Spalte wählen**, **z
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Zwei Gruppierungsschlüssel
 
 ```python
@@ -1690,6 +1836,8 @@ je_land[je_land > 3000]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Zwei Tabellen verbinden mit `merge`
 
 ```python
@@ -1715,6 +1863,8 @@ gesamt["programm"].isna().sum()      # -> 4021 ohne Teilnahme
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Datumsspalten
 
 ```python
@@ -1739,6 +1889,8 @@ df["alter_neu"] = heute.year - df["geburtsjahr"]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Ergebnisse speichern
 
 ```python
@@ -1763,6 +1915,8 @@ auswertung.to_csv("auswertung_excel.csv", index=False,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 2 · NumPy und pandas</p>
+
 ## Zusammenfassung
 
 - NumPy rechnet elementweise mit ganzen Arrays. Schleifen über Daten brauchen Sie fast nie.
@@ -1774,11 +1928,17 @@ auswertung.to_csv("auswertung_excel.csv", index=False,
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 3: Daten einlesen, aufbereiten, explorieren und visualisieren
+<p class="kicker">Teil 3</p>
+
+# Daten einlesen, aufbereiten, explorieren und visualisieren
+
+<div class="numeral">3</div>
 
 Von der Rohdatei zum geprüften, bereinigten Datensatz und zu Diagrammen, die Muster sichtbar machen.
 
 --
+
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -1791,6 +1951,8 @@ Von der Rohdatei zum geprüften, bereinigten Datensatz und zu Diagrammen, die Mu
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Von der Rohdatei zur Analyse
 
 ![](figs/d_t04_rohdatei_analyse.png)
@@ -1810,6 +1972,8 @@ Von der Rohdatei zum geprüften, bereinigten Datensatz und zu Diagrammen, die Mu
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Typische Probleme in Rohdaten
 
 | Problem | Beispiel |
@@ -1828,6 +1992,8 @@ Die fünf Fragen an jede Datei: Ist sie **vollständig**, **gültig**, **konsist
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## `read_csv`: die wichtigsten Parameter
 
 ```python
@@ -1855,6 +2021,8 @@ versicherte = pd.read_csv(
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Typische Fehler beim Einlesen
 
 | Symptom | Ursache | Abhilfe |
@@ -1875,6 +2043,8 @@ wein.shape            # -> (1599, 12)   mit sep=";"
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Daten aus einer Datenbank: `read_sql`
 
 ```python
@@ -1906,6 +2076,8 @@ print(df.head(2).round(2))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Der Titanic-Datensatz
 
 | Spalte | Bedeutung | Typ | Auffälligkeit |
@@ -1924,6 +2096,8 @@ print(df.head(2).round(2))
 | `Embarked` | Zustiegshafen (C, Q, S) | Kategorie | wenige fehlende Werte |
 
 --
+
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
 
 ## Erster Überblick: Größe und Typen
 
@@ -1951,6 +2125,8 @@ Data columns (total 12 columns):
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Kennzahlen mit `describe`
 
 ```python
@@ -1985,6 +2161,8 @@ max     80.00  512.33
 
 --
 
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Fehlende Werte finden
 
 ```python
@@ -2013,6 +2191,8 @@ Embarked     0.22
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Fehlende Werte: drei Strategien
 
 | Strategie | Befehl | Geeignet, wenn |
@@ -2034,6 +2214,8 @@ Embarked     0.22
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Fehlende Werte behandeln
 
 ```python
@@ -2060,6 +2242,8 @@ feat_df.isna().sum().sum()               # -> 0
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Duplikate
 
 ```python
@@ -2085,6 +2269,8 @@ df["PassengerId"].is_unique                  # -> True
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Datentypen korrigieren
 
 ```python
@@ -2106,6 +2292,8 @@ pd.to_numeric(pd.Series(["12.5", "7", "k. A."]), errors="coerce")
 + Datum: `pd.to_datetime`, bekannt aus dem vorigen Teil <!-- .element: class="fragment" data-fragment-index="3" -->
 
 --
+
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
 
 ## Kategorien zählen
 
@@ -2130,6 +2318,8 @@ df.groupby("Pclass")["Survived"].mean().round(2)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Ausreißer erkennen: der Boxplot
 
 <div class="two-col">
@@ -2164,6 +2354,8 @@ sns.boxplot(x=df["Fare"])
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Ausreißer mit der IQR-Regel
 
 ```python
@@ -2192,6 +2384,8 @@ df[maske].sort_values("Fare", ascending=False).head()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Ausreißer behandeln
 
 ```python
@@ -2215,6 +2409,8 @@ df["Fare_hoch"] = df["Fare"] > obergrenze
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Korrelation
 
 ```python
@@ -2239,6 +2435,8 @@ Fare           0.26
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Korrelation ist keine Kausalität
 
 + Korrelation misst einen Zusammenhang, keine Ursache <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -2256,6 +2454,8 @@ Fare           0.26
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Warum visualisieren?
 
 + Ein Diagramm macht sichtbar, was eine Tabelle mit 891 Zeilen versteckt: Trends, Ausreißer, Gruppenunterschiede <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -2278,6 +2478,8 @@ Fare           0.26
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## matplotlib: das Grundgerüst
 
 ```python
@@ -2303,6 +2505,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Mehrere Achsen in einer Figure
 
 <div class="two-col">
@@ -2340,6 +2544,8 @@ fig.tight_layout()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## seaborn: Histogramm mit `histplot`
 
 <div class="two-col">
@@ -2376,6 +2582,8 @@ ax.set_ylabel("Anzahl")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Kategorien zählen mit `countplot` und `hue`
 
 <div class="two-col">
@@ -2412,6 +2620,8 @@ ax.set_ylabel("Anzahl")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Gruppen vergleichen mit `boxplot`
 
 <div class="two-col">
@@ -2446,6 +2656,8 @@ ax.set_ylabel("Fare")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Zwei Zahlenspalten: `scatterplot` mit `hue`
 
 <div class="two-col">
@@ -2481,6 +2693,8 @@ ax.set_ylabel("Fare")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Heatmap der Korrelationsmatrix
 
 <div class="two-col">
@@ -2517,6 +2731,8 @@ ax.set_title("Korrelationsmatrix")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Überblick mit `pairplot`
 
 <div class="two-col">
@@ -2549,6 +2765,8 @@ sns.pairplot(
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Regeln für gute Diagramme
 
 + **Eine Aussage je Diagramm.** Formulieren Sie die Aussage vorher als Satz und schreiben Sie sie in den Titel <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -2568,6 +2786,8 @@ sns.pairplot(
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 3 · Daten einlesen, aufbereiten, explorieren und visualisieren</p>
+
 ## Zusammenfassung
 
 - Nach jedem Einlesen prüfen: `shape`, `head()`, `info()`. Falsches Trennzeichen, falsche Kodierung und Dezimalkomma fallen dort sofort auf
@@ -2579,11 +2799,17 @@ sns.pairplot(
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 4: Grundlagen von Machine Learning und KI
+<p class="kicker">Teil 4</p>
+
+# Grundlagen von Machine Learning und KI
+
+<div class="numeral">4</div>
 
 Was KI und Machine Learning sind, wie ein Modell aus Daten lernt und wie Sie Ihr erstes Modell trainieren.
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -2595,6 +2821,8 @@ Was KI und Machine Learning sind, wie ein Modell aus Daten lernt und wie Sie Ihr
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Was ist Künstliche Intelligenz?
 
 Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben ausführen, für die normalerweise menschliche Intelligenz erforderlich ist.
@@ -2605,6 +2833,8 @@ Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben aus
 + **Sprachverstehen:** Texte lesen und erzeugen <!-- .element: class="fragment" data-fragment-index="4" -->
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## KI, Machine Learning und Deep Learning
 
@@ -2619,6 +2849,8 @@ Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben aus
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Kurze Geschichte der KI
 
 | Zeit | Was passiert |
@@ -2631,6 +2863,8 @@ Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben aus
 | heute | Große Sprachmodelle (LLMs, z. B. GPT, BERT) verarbeiten und erzeugen natürliche Sprache |
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Wie lernt ein Modell aus Daten?
 
@@ -2648,6 +2882,8 @@ Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben aus
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Lernarten im Überblick
 
 | Lernart | Daten | Beispiel |
@@ -2662,6 +2898,8 @@ Künstliche Intelligenz (KI) bezeichnet Systeme oder Maschinen, die Aufgaben aus
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Beispiel Spam-Erkennung: Daten und Merkmale
 
 Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachrichten auswertet.
@@ -2686,6 +2924,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Beispiel Spam-Erkennung: Anwendung und Fehler
 
 **Schritt 3: neue E-Mails klassifizieren**
@@ -2705,6 +2945,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 + Rückmeldungen der Nutzer („Kein Spam", „Spam melden") fließen als neue Trainingsdaten ein <!-- .element: class="fragment" data-fragment-index="7" -->
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## ML gegenüber festen Regeln
 
@@ -2737,6 +2979,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Wo feste Regeln an Grenzen stoßen
 
 | Problem | Regelbasiert | ML-Ansatz |
@@ -2747,6 +2991,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 | **Menge** | Experten schreiben und testen laufend neue Regeln | skaliert mit den Daten: Nachtrainieren statt neuer Regeln von Hand |
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Wann sich ML lohnt und wann nicht
 
@@ -2780,6 +3026,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Grenzen von ML
 
 + **Die Vergangenheit sagt die Zukunft nicht immer voraus.** Historische Daten setzen stabile Bedingungen voraus. Sind Menschen Teil des Systems, gilt das oft nicht. Beispiel: Finanzkrisen lassen sich nicht allein aus historischen Daten vorhersagen. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -2787,6 +3035,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 + **Ein bekanntes Verfahren wird ausgenutzt.** Wird ein Algorithmus zum Standard, können Beteiligte die Eingaben gezielt manipulieren. Beispiel: CDO-Ratings vor der Finanzkrise 2008. <!-- .element: class="fragment" data-fragment-index="3" -->
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Merkmale und Zielgröße
 
@@ -2811,6 +3061,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Was ein gutes Merkmal ausmacht
 
 + fachlich plausibel <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -2820,6 +3072,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 + verständlich genug, um es mit dem Fachbereich zu besprechen <!-- .element: class="fragment" data-fragment-index="5" -->
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Trainings- und Testdaten
 
@@ -2834,6 +3088,8 @@ Ein ML-Modell sortiert unerwünschte E-Mails aus, indem es Muster in den Nachric
 </div>
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Aufteilen mit `train_test_split`
 
@@ -2861,6 +3117,8 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Datenleck (Leakage)
 
 Ein Datenleck liegt vor, wenn das Modell Informationen sieht, die im echten Einsatz zum Zeitpunkt der Vorhersage nicht verfügbar sind.
@@ -2878,6 +3136,8 @@ Ein Datenleck liegt vor, wenn das Modell Informationen sieht, die im echten Eins
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Der ML-Workflow in sechs Schritten
 
 ![](figs/d_t05_ml_workflow.png)
@@ -2887,6 +3147,8 @@ Der Ablauf ist iterativ und führt oft wieder zur Datenphase zurück.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Die sechs Schritte im Einzelnen
 
 | Schritt | Was passiert | Werkzeug im Kurs |
@@ -2902,6 +3164,8 @@ Der Ablauf ist iterativ und führt oft wieder zur Datenphase zurück.
 > Gute Merkmale verbessern ein Modell meist mehr als ein Wechsel des Verfahrens.
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Das erste Modell in zehn Zeilen
 
@@ -2924,6 +3188,8 @@ print(model.score(X_test, y_test))         # -> 1.0
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Was k-nächste Nachbarn dabei tut
 
 ![](figs/knn_nachbarn.png) <!-- .element: style="max-height: 400px" -->
@@ -2933,6 +3199,8 @@ print(model.score(X_test, y_test))         # -> 1.0
 + Rechts dieselbe Abstimmung für jeden Punkt der Fläche: so entstehen die Entscheidungsgebiete <!-- .element: class="fragment" data-fragment-index="3" -->
 
 --
+
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
 
 ## Estimator-Schnittstelle: `fit`, `predict`, `score`
 
@@ -2956,6 +3224,8 @@ print(model.score(X_test, y_test))         # -> 0.9666...
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Typische Anwendungsfelder
 
 | Feld | Beispiele |
@@ -2968,6 +3238,8 @@ print(model.score(X_test, y_test))         # -> 0.9666...
 
 --
 
+<p class="eyebrow">Teil 4 · Grundlagen von Machine Learning und KI</p>
+
 ## Zusammenfassung
 
 - KI ist der Oberbegriff, ML lernt aus Daten, Deep Learning nutzt neuronale Netze
@@ -2979,11 +3251,17 @@ print(model.score(X_test, y_test))         # -> 0.9666...
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 5: Überwachtes Lernen: Regression und Klassifikation
+<p class="kicker">Teil 5</p>
+
+# Überwachtes Lernen: Regression und Klassifikation
+
+<div class="numeral">5</div>
 
 Zahlen vorhersagen mit linearer Regression, Klassen vorhersagen mit logistischer Regression, Bäumen, Random Forest, SVM und k-nächsten Nachbarn.
 
 --
+
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -2994,6 +3272,8 @@ Zahlen vorhersagen mit linearer Regression, Klassen vorhersagen mit logistischer
 - Modelle mit `classification_report` nebeneinanderstellen
 
 --
+
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
 
 ## Regression und Klassifikation im Vergleich
 
@@ -3008,6 +3288,8 @@ Beides ist überwachtes Lernen: Für jedes Trainingsbeispiel ist die richtige An
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Idee der linearen Regression
 
 Eine Gerade durch die Datenpunkte, die den Zusammenhang möglichst gut beschreibt.
@@ -3021,6 +3303,8 @@ Eine Gerade durch die Datenpunkte, die den Zusammenhang möglichst gut beschreib
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Modellgleichung
 
 Ein Merkmal:
@@ -3047,6 +3331,8 @@ $$y = b + m_1 x_1 + m_2 x_2 + \dots + m_n x_n$$
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Verlust (MSE) und Gradientenabstieg
 
 Gesucht sind die Werte für $m$ und $b$ mit dem kleinsten mittleren quadratischen Fehler:
@@ -3071,6 +3357,8 @@ $$m := m - \alpha \cdot \frac{\partial MSE}{\partial m} \qquad b := b - \alpha \
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Gradientenabstieg als Idee
 
 ![](figs/gradientenabstieg_idee.png)
@@ -3082,11 +3370,15 @@ $$m := m - \alpha \cdot \frac{\partial MSE}{\partial m} \qquad b := b - \alpha \
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Lernrate: zu klein und zu groß
 
 ![](figs/gd_lernrate.png)
 
 --
+
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
 
 ## Lokales Minimum und Plateau
 
@@ -3095,6 +3387,8 @@ $$m := m - \alpha \cdot \frac{\partial MSE}{\partial m} \qquad b := b - \alpha \
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Gradientenabstieg in NumPy
 
 ```python
@@ -3122,6 +3416,8 @@ print(round(m, 3), round(b, 3))             # -> 2.508 0.944
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Lernraten im Vergleich
 
 ![](figs/gd_lernraten_vergleich.png)
@@ -3129,6 +3425,8 @@ print(round(m, 3), round(b, 3))             # -> 2.508 0.944
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Exakte Lösung und Varianten des Gradientenabstiegs
 
 + Für die lineare Regression lässt sich das Minimum des MSE auch direkt berechnen: exakt, ohne Lernrate, schnell bei kleinen bis mittleren Datensätzen <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -3146,17 +3444,23 @@ print(round(m, 3), round(b, 3))             # -> 2.508 0.944
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## SGD: die ersten Schritte
 
 ![](figs/gd_sgd_schritte.png)
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Batch, Mini-Batch und SGD im Parameterraum
 
 ![](figs/gd_pfade.png)
 
 --
+
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
 
 ## Datensatz California Housing
 
@@ -3179,6 +3483,8 @@ print(X.columns.tolist())
 Jede Zeile ist ein Bezirk in Kalifornien: mittleres Einkommen, Alter der Häuser, Zimmer und Schlafzimmer pro Haushalt, Einwohner, Belegung, Lage.
 
 --
+
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
 
 ## `LinearRegression` trainieren
 
@@ -3203,6 +3509,8 @@ print(round(r2_score(y_test, y_pred), 3))            # -> 0.597
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Koeffizienten lesen
 
 ```python
@@ -3235,6 +3543,8 @@ Longitude    -0.441
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Klassifikation: Problemstellung
 
 ![](figs/d_t06_klassifikation_problem.png)
@@ -3247,6 +3557,8 @@ Longitude    -0.441
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Datensatz Brustkrebs
 
 ```python
@@ -3274,6 +3586,8 @@ print(np.bincount(y))        # -> [212 357]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Vorbereitung: teilen, dann skalieren
 
 ```python
@@ -3301,6 +3615,8 @@ X_test_s = scaler.transform(X_test)         # wendet sie nur an
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Logistische Regression: Idee
 
 + Trotz des Namens ein Verfahren für **Klassifikation** <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -3317,6 +3633,8 @@ X_test_s = scaler.transform(X_test)         # wendet sie nur an
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Sigmoid und Schwelle
 
 $$\sigma(z) = \frac{1}{1 + e^{-z}}$$
@@ -3329,6 +3647,8 @@ $$\sigma(z) = \frac{1}{1 + e^{-z}}$$
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Logistische Regression in scikit-learn
 
 ```python
@@ -3354,6 +3674,8 @@ print(classification_report(y_test, y_pred,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Wahrscheinlichkeiten und Schwelle verschieben
 
 ```python
@@ -3380,6 +3702,8 @@ print(confusion_matrix(y_test, y_streng))
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Entscheidungsbaum: Idee
 
 ![](figs/d_t06_entscheidungsbaum.png)
@@ -3392,6 +3716,8 @@ print(confusion_matrix(y_test, y_streng))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Entscheidungsbaum in scikit-learn
 
 ```python
@@ -3408,6 +3734,8 @@ print(round(baum.score(X_test, y_test), 3))   # -> 0.886
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Der Baum als Diagramm
 
 ![](figs/d_t06_baum_brustkrebs.png)
@@ -3419,6 +3747,8 @@ print(round(baum.score(X_test, y_test), 3))   # -> 0.886
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Baumtiefe
 
 | `max_depth` | Accuracy Training | Accuracy Test |
@@ -3443,6 +3773,8 @@ print(round(baum.score(X_test, y_test), 3))   # -> 0.886
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Random Forest: Idee
 
 + **Ensemble-Verfahren:** kombiniert viele Entscheidungsbäume <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -3459,6 +3791,8 @@ print(round(baum.score(X_test, y_test), 3))   # -> 0.886
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Random Forest in scikit-learn
 
 ```python
@@ -3498,6 +3832,8 @@ print(wichtig.sort_values(ascending=False).head(3).round(3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## SVM: Trennlinie und Margin
 
 ![](figs/svm_margin.png)
@@ -3510,6 +3846,8 @@ print(wichtig.sort_values(ascending=False).head(3).round(3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## SVM: Soft Margin und Kernel
 
 + **Hard Margin:** perfekte Trennung ohne Fehler. Funktioniert nur bei sauber trennbaren Daten und neigt zu Overfitting <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -3530,6 +3868,8 @@ print(wichtig.sort_values(ascending=False).head(3).round(3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## SVM und k-nächste Nachbarn in scikit-learn
 
 <div class="two-col">
@@ -3570,6 +3910,8 @@ print(round(knn.score(X_test_s, y_test), 3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Modellvergleich in einer Schleife
 
 ```python
@@ -3594,6 +3936,8 @@ for name, modell in modelle.items():
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Modellvergleich als Tabelle
 
 | Verfahren | Accuracy Training | Accuracy Test | Skalierung nötig | Nachvollziehbar | Wichtigste Stellschraube |
@@ -3609,6 +3953,8 @@ for name, modell in modelle.items():
 
 --
 
+<p class="eyebrow">Teil 5 · Überwachtes Lernen: Regression und Klassifikation</p>
+
 ## Zusammenfassung
 
 - Lineare Regression legt eine Gerade (oder Ebene) durch die Daten. Training heißt: den MSE minimieren
@@ -3619,11 +3965,17 @@ for name, modell in modelle.items():
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 6: Modelltraining, Feature Engineering, Hyperparameter und Evaluation
+<p class="kicker">Teil 6</p>
+
+# Modelltraining, Feature Engineering, Hyperparameter und Evaluation
+
+<div class="numeral">6</div>
 
 Wie Sie Merkmale aufbereiten, Modelle ehrlich prüfen, Einstellungen systematisch suchen und Ergebnisse mit den passenden Kennzahlen bewerten.
 
 --
+
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -3636,6 +3988,8 @@ Wie Sie Merkmale aufbereiten, Modelle ehrlich prüfen, Einstellungen systematisc
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Feature Engineering im Überblick
 
 Feature Engineering heißt: aus Rohdaten Merkmale machen, mit denen ein Modell gut lernen kann.
@@ -3654,6 +4008,8 @@ Feature Engineering heißt: aus Rohdaten Merkmale machen, mit denen ein Modell g
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Skalierung: wann sie nötig ist
 
 `Age` liegt zwischen 0 und 80, `Fare` zwischen 0 und 512. Ohne Skalierung dominiert bei vielen Verfahren das Merkmal mit den größeren Zahlen.
@@ -3669,6 +4025,8 @@ Feature Engineering heißt: aus Rohdaten Merkmale machen, mit denen ein Modell g
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## StandardScaler und MinMaxScaler
 
 | Scaler | Formel | Ergebnis | Einsatz |
@@ -3694,6 +4052,8 @@ X_test_scaled = scaler.transform(X_test)        # wendet sie nur an
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## One-Hot- gegenüber Label-Encoding
 
 <div class="two-col">
@@ -3729,6 +4089,8 @@ X_test_scaled = scaler.transform(X_test)        # wendet sie nur an
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Encoding in pandas und scikit-learn
 
 ```python
@@ -3756,6 +4118,8 @@ print(df[ ["Sex", "Sex_label"] ].head(3))   # female -> 0, male -> 1
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Log-Transformation schiefer Größen
 
 ![](figs/fare_log_transformation.png)
@@ -3771,6 +4135,8 @@ df["Fare_log"] = np.log1p(df["Fare"])   # log(1 + x), verträgt auch Fare = 0
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Neue Merkmale aus vorhandenen
 
 ```python
@@ -3800,6 +4166,8 @@ print(df.groupby("Familiengroesse")["Survived"].mean().round(2))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Train, Validierung und Test
 
 | Teil | Wofür | Wie oft ansehen |
@@ -3824,6 +4192,8 @@ X_train, X_val, y_train, y_val = train_test_split(
 
 --
 
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Overfitting und Underfitting
 
 + **Underfitting:** Das Modell ist zu einfach und verpasst das Muster. Schlecht auf Trainings- und auf neuen Daten. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -3834,6 +4204,8 @@ X_train, X_val, y_train, y_val = train_test_split(
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Polynombeispiel: Code
 
 ```python
@@ -3862,6 +4234,8 @@ Grad 11: Training 0.000, neu 0.111
 
 --
 
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Polynombeispiel: Grad 1, 4 und 11
 
 ![](figs/overfitting_polynom.png)
@@ -3869,6 +4243,8 @@ Grad 11: Training 0.000, neu 0.111
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Bias und Varianz als Idee
 
 | | Underfitting | Overfitting |
@@ -3886,6 +4262,8 @@ Grad 11: Training 0.000, neu 0.111
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Cross-Validation: die Idee
 
 Ein einzelner Split hängt vom Zufall ab. Cross-Validation teilt die Daten in k Blöcke (Folds) und lässt jeden Block einmal Prüfdaten sein.
@@ -3901,6 +4279,8 @@ Ergebnis: Mittelwert und Streuung der 5 Scores
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## `cross_val_score` und `StratifiedKFold`
 
 ```python
@@ -3926,6 +4306,8 @@ print(f"Mittel: {scores.mean():.3f}, Streuung: {scores.std():.3f}")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Hyperparameter gegenüber Parametern
 
 | | Parameter | Hyperparameter |
@@ -3941,6 +4323,8 @@ print(f"Mittel: {scores.mean():.3f}, Streuung: {scores.std():.3f}")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## GridSearchCV: beste Tiefe für einen Baum
 
 ```python
@@ -3970,6 +4354,8 @@ print(f"R² auf dem Testteil: {search.score(X_test, y_test):.2f}")   # -> 0.71
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## GridSearchCV: Tiefe eines Random Forest
 
 ```python
@@ -3995,6 +4381,8 @@ print(f"F1 auf dem Testteil: {f1_score(y_test, search.predict(X_test)):.3f}")
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## RandomizedSearchCV und die Grenzen der Gittersuche
 
 | Verfahren | Vorgehen | Geeignet, wenn |
@@ -4019,6 +4407,8 @@ print(search.best_params_, round(search.best_score_, 3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Evaluation Regression: MAE
 
 **Mean Absolute Error:** mittlere absolute Abweichung
@@ -4044,6 +4434,8 @@ print(mean_absolute_error(y_true, y_pred))   # -> 1.33 = (1 + 0 + 3) / 3
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Evaluation Regression: MSE und RMSE
 
 **Mean Squared Error:** mittlerer quadratischer Fehler
@@ -4073,6 +4465,8 @@ rmse = np.sqrt(mse)                          # -> 1.83
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Evaluation Regression: R²
 
 **Bestimmtheitsmaß**
@@ -4096,6 +4490,8 @@ print(r2_score(y_true, y_pred))   # -> 0.21 = 1 - 10 / 12.67
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Regressionskennzahlen im Zusammenhang
 
 ```python
@@ -4120,6 +4516,8 @@ print(f"R²:   {r2_score(y_test, y_pred):.2f}")  # -> 0.60
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Konfusionsmatrix am Zahlenbeispiel
 
 Zehn Fälle, Klasse 1 = „krank", Klasse 0 = „gesund":
@@ -4140,6 +4538,8 @@ y_pred = [0, 1, 1, 1, 0, 1, 0, 1, 1, 0]   # Vorhersage des Modells
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Accuracy, Precision, Recall und F1 von Hand
 
 Aus der Matrix: TP = 4, FP = 2, FN = 1, TN = 3
@@ -4157,6 +4557,8 @@ Aus der Matrix: TP = 4, FP = 2, FN = 1, TN = 3
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Kennzahlen mit scikit-learn
 
 ```python
@@ -4181,6 +4583,8 @@ print(round(f1_score(y_true, y_pred), 2))          # -> 0.73
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Welcher Fehler ist teurer?
 
 | Anwendung | False Positive (Fehlalarm) | False Negative (übersehen) | Teurer |
@@ -4196,6 +4600,8 @@ print(round(f1_score(y_true, y_pred), 2))          # -> 0.73
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Schwelle verschieben
 
 `predict()` entscheidet bei Wahrscheinlichkeit ≥ 0.5 für Klasse 1. Diese Schwelle können Sie selbst setzen.
@@ -4222,6 +4628,8 @@ for schwelle in [0.5, 0.3]:
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## ROC von Hand: Beispieldaten
 
 Fünf Fälle mit wahrem Label und vorhergesagter Wahrscheinlichkeit für Klasse 1:
@@ -4241,6 +4649,8 @@ Fünf Fälle mit wahrem Label und vorhergesagter Wahrscheinlichkeit für Klasse 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## ROC von Hand: Schwellen durchprobieren
 
 | Schwelle t | als positiv vorhergesagt | TP | FP | FN | TN | TPR = TP / (TP + FN) | FPR = FP / (FP + TN) |
@@ -4259,6 +4669,8 @@ Fünf Fälle mit wahrem Label und vorhergesagter Wahrscheinlichkeit für Klasse 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## ROC-Kurve und AUC
 
 <div class="two-col">
@@ -4292,6 +4704,8 @@ print(roc_auc_score(y, p))   # -> 0.5
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Accuracy bei ungleichen Klassen
 
 1000 Personen, 950 gesund, 50 krank. Ein „Modell" sagt immer „gesund":
@@ -4315,6 +4729,8 @@ print(roc_auc_score(y, p))   # -> 0.5
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Ungleiche Klassen ohne Zusatzpakete behandeln
 
 ```python
@@ -4344,6 +4760,8 @@ print(classification_report(y_test, model.predict(X_test)))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## `classification_report` lesen
 
 ```python
@@ -4369,6 +4787,8 @@ weighted avg       0.71      0.70      0.70        10
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Bewertungskriterien für Modelle
 
 Eine gute Kennzahl reicht im Betrieb nicht. Ein Modell muss auch diese Fragen bestehen:
@@ -4384,6 +4804,8 @@ Eine gute Kennzahl reicht im Betrieb nicht. Ein Modell muss auch diese Fragen be
 
 --
 
+<p class="eyebrow">Teil 6 · Modelltraining, Feature Engineering, Hyperparameter und Evaluation</p>
+
 ## Zusammenfassung
 
 + Skalieren für abstands- und gradientenbasierte Verfahren, One-Hot für Kategorien ohne Rangfolge, `np.log1p` für schiefe Größen, neue Merkmale aus Fachwissen <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -4395,11 +4817,17 @@ Eine gute Kennzahl reicht im Betrieb nicht. Ein Modell muss auch diese Fragen be
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 7: Unüberwachtes Lernen: Clustering und Segmentierung
+<p class="kicker">Teil 7</p>
+
+# Unüberwachtes Lernen: Clustering und Segmentierung
+
+<div class="numeral">7</div>
 
 Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachlich beschreiben.
 
 --
+
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -4410,6 +4838,8 @@ Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachl
 + Wo k-Means an Grenzen stößt und wie PCA viele Merkmale in zwei Dimensionen darstellt <!-- .element: class="fragment" data-fragment-index="5" -->
 
 --
+
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
 
 ## Unüberwachtes Lernen: wofür
 
@@ -4422,6 +4852,8 @@ Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachl
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Unterschied zur Klassifikation
 
 | | Klassifikation | Clustering |
@@ -4437,6 +4869,8 @@ Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachl
 > Die Clusternummern 0, 1, 2 sind beliebig. Bei einem neuen Lauf mit anderem Startwert kann dieselbe Gruppe eine andere Nummer tragen.
 
 --
+
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
 
 ## k-Means Schritt für Schritt
 
@@ -4456,6 +4890,8 @@ Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachl
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## k-Means als Skizze
 
 ![](figs/kmeans_schritte.png)
@@ -4466,6 +4902,8 @@ Gruppen in Daten finden, wenn es keine Zielgröße gibt, und diese Gruppen fachl
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## `KMeans` in scikit-learn auf `make_blobs`
 
 ```python
@@ -4493,6 +4931,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Ergebnis: gefundene Cluster und Zentren
 
 ![](figs/kmeans_blobs.png)
@@ -4500,6 +4940,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## k wählen mit der Ellbogen-Kurve
 
 <div class="two-col">
@@ -4538,6 +4980,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Silhouetten-Wert
 
 Für jeden Punkt: Wie nah liegt er an seinem eigenen Cluster (a), wie nah am nächsten fremden Cluster (b)?
@@ -4564,6 +5008,8 @@ for k in range(2, 7):
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Skalieren vor dem Clustern
 
 k-Means rechnet mit Abständen. Ohne Skalierung bestimmt das Merkmal mit den größten Zahlen fast allein das Ergebnis.
@@ -4599,6 +5045,8 @@ X_scaled = StandardScaler().fit_transform(df[merkmale])
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Segmentierung der Versichertendaten: Cluster bilden
 
 ```python
@@ -4623,6 +5071,8 @@ print(df["segment"].value_counts().sort_index())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Profil je Segment mit `groupby`
 
 ```python
@@ -4647,6 +5097,8 @@ print(pd.crosstab(df["segment"], df["zusatzversicherung"],
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Segmenten sprechende Namen geben
 
 ```python
@@ -4676,6 +5128,8 @@ print(df["segment_name"].value_counts())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Grenzen von k-Means
 
 | Grenze | Was passiert | Was Sie tun können |
@@ -4689,6 +5143,8 @@ print(df["segment_name"].value_counts())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## DBSCAN als Alternative
 
 DBSCAN bildet Cluster dort, wo Punkte dicht beieinander liegen. Punkte in dünn besetzten Gegenden gelten als Rauschen.
@@ -4714,6 +5170,8 @@ print(pd.Series(labels).value_counts().sort_index())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## PCA zur zweidimensionalen Darstellung
 
 Vier Merkmale lassen sich nicht in ein Streudiagramm zeichnen. PCA (Hauptkomponentenanalyse) bildet neue Achsen, die möglichst viel Streuung der Daten behalten.
@@ -4738,6 +5196,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Segmente in der PCA-Ebene
 
 ![](figs/pca_segmente.png)
@@ -4745,6 +5205,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## t-SNE als Ausblick
 
 t-SNE (t-distributed Stochastic Neighbor Embedding) ordnet Punkte in 2D so an, dass Nachbarn aus dem hochdimensionalen Raum Nachbarn bleiben.
@@ -4771,6 +5233,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 7 · Unüberwachtes Lernen: Clustering und Segmentierung</p>
+
 ## Zusammenfassung
 
 + Unüberwachtes Lernen arbeitet ohne Zielgröße. Clustering liefert Gruppennummern, die Bedeutung ergänzen Sie. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -4782,11 +5246,17 @@ plt.show()
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 8: Einführung in Deep Learning
+<p class="kicker">Teil 8</p>
+
+# Einführung in Deep Learning
+
+<div class="numeral">8</div>
 
 Vom einzelnen Neuron zum trainierten Netz in PyTorch, das Kleidungsstücke auf Bildern erkennt.
 
 --
+
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -4797,6 +5267,8 @@ Vom einzelnen Neuron zum trainierten Netz in PyTorch, das Kleidungsstücke auf B
 + Wann sich Deep Learning lohnt und wann ein klassisches Modell die bessere Wahl ist <!-- .element: class="fragment" data-fragment-index="5" -->
 
 --
+
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
 
 ## Vom biologischen zum künstlichen Neuron
 
@@ -4812,6 +5284,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Das künstliche Neuron: Gewichte, Bias, Aktivierung
 
 ![](figs/d_t09_neuron.png)
@@ -4832,6 +5306,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Vom Neuron zum Netz
 
 ![](figs/d_t09_netz_klassisch.png) <!-- .element: style="max-height: 400px" -->
@@ -4843,6 +5319,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Schichten: das Feed-Forward-Netz
 
 ![](figs/d_t09_feed_forward.png)
@@ -4856,6 +5334,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Warum Nichtlinearität und Tiefe helfen: XOR
 
 ![](figs/xor_trennbarkeit.png)
@@ -4868,6 +5348,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Aktivierungsfunktionen
 
 | Funktion    | Formel                            | Wertebereich        | Typischer Einsatz                                             |
@@ -4889,6 +5371,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Aktivierungsfunktionen im Bild
 
 ![](figs/aktivierungsfunktionen.png)
@@ -4896,6 +5380,8 @@ Künstliche neuronale Netze sind vom Gehirn inspiriert: Milliarden von Neuronen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Verlustfunktionen
 
 Die Verlustfunktion misst mit einer einzigen Zahl, wie schlecht die Vorhersagen sind. Das Training macht diese Zahl kleiner.
@@ -4911,6 +5397,8 @@ Die Verlustfunktion misst mit einer einzigen Zahl, wie schlecht die Vorhersagen 
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Training als Schleife
 
 ![](figs/d_t09_training_schleife.png)
@@ -4923,6 +5411,8 @@ Die Verlustfunktion misst mit einer einzigen Zahl, wie schlecht die Vorhersagen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Epoche, Batch, Lernrate und Optimierer
 
 | Begriff      | Bedeutung                                                                                  | Im Beispiel                   |
@@ -4939,6 +5429,8 @@ Die Verlustfunktion misst mit einer einzigen Zahl, wie schlecht die Vorhersagen 
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Overfitting bei Netzen: Dropout und Early Stopping
 
 Ein Netz mit hunderttausend Gewichten kann die Trainingsdaten auswendig lernen. Das Zeichen dafür kennen Sie schon: der Verlust auf den Trainingsdaten sinkt weiter, der auf den Validierungsdaten steigt wieder.
@@ -4974,6 +5466,8 @@ self.drop = nn.Dropout(0.3)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## PyTorch: Tensoren anlegen und rechnen
 
 ```python
@@ -4999,6 +5493,8 @@ Ein Tensor verhält sich wie ein NumPy-Array. Zusätzlich kann er Gradienten mit
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Tensoren, NumPy und das Gerät
 
 ```python
@@ -5025,6 +5521,8 @@ t = t.to(device)
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Autograd an einer kleinen Funktion
 
 ```python
@@ -5044,6 +5542,8 @@ print(x.grad)                               # -> tensor(7.)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Ein einzelner Trainingsschritt
 
 ```python
@@ -5070,6 +5570,8 @@ Nach einem einzigen Schritt ist der Verlust kleiner als vorher. Training heißt,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## FashionMNIST laden
 
 ```python
@@ -5098,6 +5600,8 @@ print(bilder.shape, labels.shape)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Ein `nn.Module` mit zwei Linearschichten
 
 ```python
@@ -5125,6 +5629,8 @@ print(sum(p.numel() for p in model.parameters()))    # -> 101770
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Die vollständige Trainingsschleife
 
 ```python
@@ -5151,6 +5657,8 @@ for epoch in range(n_epochs):
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Genauigkeit auf den Testdaten
 
 ```python
@@ -5172,6 +5680,8 @@ print(f"Genauigkeit: {correct / total * 100:.2f} %")
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Modell speichern und laden
 
 ```python
@@ -5189,6 +5699,8 @@ model2.eval()                                    # bereit für Vorhersagen
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## CNN: die Faltung
 
 Ein kleiner Filter (zum Beispiel 3 x 3) wandert über das Bild. An jeder Stelle multipliziert er die Pixelwerte mit den Filterwerten und summiert die Produkte. Das Ergebnis ist eine **Feature Map**.
@@ -5210,6 +5722,8 @@ nn.Conv2d(1, 32, kernel_size=3, padding=1)    # 1x28x28 -> 32x28x28
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## CNN: Pooling und der Nutzen für Bilder
 
 $$\underbrace{\left(\begin{array}{cc|cc} 1 & 3 & 2 & 1 \\ 4 & 6 & 5 & 7 \\ \hline 8 & 6 & 9 & 4 \\ 3 & 2 & 4 & 8 \end{array}\right)}_{\text{Feature Map } 4 \times 4} \;\xrightarrow{\;\text{Max-Pooling } 2 \times 2\;}\; \begin{pmatrix} 6 & 7 \\ 8 & 9 \end{pmatrix}$$
@@ -5223,6 +5737,8 @@ $$\underbrace{\left(\begin{array}{cc|cc} 1 & 3 & 2 & 1 \\ 4 & 6 & 5 & 7 \\ \hlin
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Hugging Face `datasets`
 
 ```python
@@ -5247,6 +5763,8 @@ loader = DataLoader(train, batch_size=64, shuffle=True)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Typische Anwendungsfelder
 
 | Daten              | Übliche Netze                        | Beispiele                                                        |
@@ -5262,6 +5780,8 @@ loader = DataLoader(train, batch_size=64, shuffle=True)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Deep Learning oder klassisches ML
 
 | Frage                                   | spricht für klassisches ML                          | spricht für Deep Learning                           |
@@ -5276,6 +5796,8 @@ loader = DataLoader(train, batch_size=64, shuffle=True)
 > Beginnen Sie mit einem einfachen Modell aus scikit-learn als Vergleichswert. Ein Netz muss diesen Wert erst schlagen, bevor sich der Mehraufwand lohnt.
 
 --
+
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
 
 ## Ausblick: Transformer und Sprachmodelle
 
@@ -5292,6 +5814,8 @@ Literatur: Vaswani et al.: Attention Is All You Need (2017). Goodfellow, Bengio,
 
 --
 
+<p class="eyebrow">Teil 8 · Einführung in Deep Learning</p>
+
 ## Zusammenfassung
 
 + Ein Neuron rechnet `z = w*x + b` und wendet darauf eine Aktivierungsfunktion an. Ohne Aktivierung bliebe jedes Netz linear <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -5303,11 +5827,17 @@ Literatur: Vaswani et al.: Attention Is All You Need (2017). Goodfellow, Bengio,
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 9: Der ML-Workflow mit scikit-learn
+<p class="kicker">Teil 9</p>
+
+# Der ML-Workflow mit scikit-learn
+
+<div class="numeral">9</div>
 
 Aufbereitung, Modell und Bewertung in einem einzigen Objekt zusammenbauen, prüfen, speichern.
 
 --
+
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -5320,6 +5850,8 @@ Aufbereitung, Modell und Bewertung in einem einzigen Objekt zusammenbauen, prüf
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Die drei Rollen in scikit-learn
 
 | Rolle | Methoden | Was passiert | Beispiele |
@@ -5335,6 +5867,8 @@ Aufbereitung, Modell und Bewertung in einem einzigen Objekt zusammenbauen, prüf
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Bekannt aus Teil 5: teilen, dann skalieren
 
 ```python
@@ -5362,6 +5896,8 @@ print(modell.score(X_test_s, y_test))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Was beim Leck durchsickert
 
 ```python
@@ -5386,6 +5922,8 @@ print(StandardScaler().fit(X_tr).mean_)   # -> [29.73 31.95]  nur Training
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Wo die Handarbeit an Grenzen stößt
 
 + Jeder weitere Schritt (fehlende Werte füllen, Encoding, Skalierung) braucht wieder ein eigenes `fit` auf Training und `transform` auf Test <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -5401,6 +5939,8 @@ print(StandardScaler().fit(X_tr).mean_)   # -> [29.73 31.95]  nur Training
 </div>
 
 --
+
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
 
 ## `Pipeline` mit zwei Schritten
 
@@ -5423,6 +5963,8 @@ print(pipe.score(X_test, y_test))   # rohe Testdaten hinein
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Was `fit` und `predict` in der Pipeline auslösen
 
 ```text
@@ -5441,6 +5983,8 @@ pipe.predict(X_test)
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Auf einzelne Schritte zugreifen
 
 ```python
@@ -5458,6 +6002,8 @@ pipe.set_params(modell__C=0.1)         # Einstellung ändern
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Titanic: Spalten wählen
 
 ```python
@@ -5482,6 +6028,8 @@ print(X.isna().sum())   # -> Age 177, Embarked 2, sonst 0
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Split mit `stratify`
 
 ```python
@@ -5500,6 +6048,8 @@ print(y_train.mean(), y_test.mean()) # -> 0.383 0.385
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Aufbereitung je Spaltengruppe mit `ColumnTransformer`
 
 ![](figs/d_t10_column_transformer.png)
@@ -5508,6 +6058,8 @@ print(y_train.mean(), y_test.mean()) # -> 0.383 0.385
 + `ColumnTransformer` wendet auf jede Spaltengruppe einen eigenen Transformer an und klebt die Ergebnisse nebeneinander <!-- .element: class="fragment" data-fragment-index="2" -->
 
 --
+
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
 
 ## Zwei kleine Pipelines für zwei Spaltengruppen
 
@@ -5531,6 +6083,8 @@ categorical_pipe = Pipeline([
 + Kategorien: fehlende Werte mit dem häufigsten Wert füllen, danach One-Hot-Encoding <!-- .element: class="fragment" data-fragment-index="2" -->
 
 --
+
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
 
 ## `ColumnTransformer` zusammensetzen
 
@@ -5556,6 +6110,8 @@ print(preprocess.get_feature_names_out())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## `handle_unknown="ignore"` und unbekannte Kategorien
 
 ```python
@@ -5577,6 +6133,8 @@ print(tolerant.transform(neu).toarray())  # -> [ [0. 0. 0.] ]
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Vollständige Pipeline mit logistischer Regression
 
 ```python
@@ -5596,6 +6154,8 @@ clf.fit(X_train, y_train)
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Modell tauschen: Random Forest
 
 ```python
@@ -5614,6 +6174,8 @@ rf.fit(X_train, y_train)
 + `random_state=1` im Modell, weil der Random Forest selbst Zufall benutzt <!-- .element: class="fragment" data-fragment-index="3" -->
 
 --
+
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
 
 ## Cross-Validation der ganzen Pipeline
 
@@ -5635,6 +6197,8 @@ for name, pipe in [("LogReg", clf), ("RandomForest", rf)]:
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## `GridSearchCV` über Pipeline-Parameter
 
 ```python
@@ -5658,6 +6222,8 @@ print(round(search.best_score_, 3))   # -> 0.81
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Ergebnisse der Suche lesen
 
 ```python
@@ -5676,6 +6242,8 @@ best = search.best_estimator_     # fertige, neu trainierte Pipeline
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Auswertung auf dem Testset
 
 ```python
@@ -5701,6 +6269,8 @@ print(classification_report(y_test, y_pred, digits=2))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Pipeline speichern und laden
 
 ```python
@@ -5725,6 +6295,8 @@ print(geladen.score(X_test, y_test))   # -> 0.84, wie vorher
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Vorhersage für neue Daten
 
 ```python
@@ -5744,6 +6316,8 @@ print(geladen.predict_proba(neu).round(2))   # -> [ [0.06 0.94] ]
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Reproduzierbarkeit
 
 ```python
@@ -5766,6 +6340,8 @@ print(sys.version.split()[0], sklearn.__version__,
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Der Workflow im Überblick
 
 ![](figs/d_t10_workflow_ueberblick.png)
@@ -5776,6 +6352,8 @@ print(sys.version.split()[0], sklearn.__version__,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Checkliste: minimaler reproduzierbarer Workflow
 
 + Zielgröße und Merkmalsspalten ausdrücklich benennen, Kennungen weglassen <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -5790,6 +6368,8 @@ print(sys.version.split()[0], sklearn.__version__,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Häufige Fehler im Workflow
 
 | Fehler | Folge |
@@ -5804,6 +6384,8 @@ print(sys.version.split()[0], sklearn.__version__,
 
 --
 
+<p class="eyebrow">Teil 9 · Der ML-Workflow mit scikit-learn</p>
+
 ## Zusammenfassung
 
 + Transformer und Modelle teilen sich `fit`, `transform` und `predict`, deshalb lassen sie sich zu einer `Pipeline` verketten <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -5815,11 +6397,17 @@ print(sys.version.split()[0], sklearn.__version__,
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 10: Praxisbeispiele und Interpretation von Modellen
+<p class="kicker">Teil 10</p>
+
+# Praxisbeispiele und Interpretation von Modellen
+
+<div class="numeral">10</div>
 
 Drei Fragestellungen mit demselben Workflow lösen und danach prüfen, was die Modelle gelernt haben.
 
 --
+
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -5832,6 +6420,8 @@ Drei Fragestellungen mit demselben Workflow lösen und danach prüfen, was die M
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Drei Beispiele, ein Ablauf
 
 | | Klassifikation | Regression | Clustering |
@@ -5846,6 +6436,8 @@ Drei Fragestellungen mit demselben Workflow lösen und danach prüfen, was die M
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Klassifikation: Maschinenausfall vorhersagen
 
 ```python
@@ -5868,6 +6460,8 @@ print(df["Machine failure"].value_counts())    # -> 0: 9661, 1: 339
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Spalten wählen, ohne die Antwort mitzugeben
 
 ```python
@@ -5896,6 +6490,8 @@ prep = ColumnTransformer([
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Baseline: hohe Accuracy, kaum Recall
 
 ```python
@@ -5923,6 +6519,8 @@ print(bewerte(LogisticRegression(max_iter=1000)))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## `class_weight="balanced"`: seltene Klasse stärker gewichten
 
 ```python
@@ -5949,6 +6547,8 @@ print(bewerte(RandomForestClassifier(n_estimators=200, min_samples_leaf=5,
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Schwellenwert festlegen und auf dem Testset prüfen
 
 ```python
@@ -5975,6 +6575,8 @@ print(confusion_matrix(y_test, y_pred))   # -> [ [1792 140] [3 65] ]
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Regression: Hauswerte mit Pipeline
 
 ```python
@@ -6000,6 +6602,8 @@ reg.fit(X_train, y_train)
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## RMSE, MAE und R² auf dem Testset
 
 ```python
@@ -6023,6 +6627,8 @@ print(round(r2_score(y_test, y_pred), 3))                     # -> 0.597
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Residuenplot zeichnen
 
 ```python
@@ -6043,6 +6649,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Residuenplot lesen
 
 ![](figs/t11_residuen_california.png)
@@ -6050,6 +6658,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Clustering: Versicherte segmentieren
 
 ```python
@@ -6075,6 +6685,8 @@ print(df["segment"].value_counts().sort_index())
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Segmentprofil berechnen
 
 ```python
@@ -6100,6 +6712,8 @@ segment
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Segmente beschreiben und benennen
 
 ![](figs/t11_segmentprofil.png)
@@ -6107,6 +6721,8 @@ segment
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Koeffizienten eines linearen Modells lesen
 
 ```python
@@ -6140,6 +6756,8 @@ Population -0.000    -0.004
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## `plot_tree` mit Merkmalsnamen
 
 ```python
@@ -6164,6 +6782,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Entscheidungsbaum lesen
 
 ![](figs/t11_baum_titanic.png)
@@ -6171,6 +6791,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## `feature_importances_` des Random Forest
 
 ```python
@@ -6193,6 +6815,8 @@ print(wichtigkeit.head(5).round(3))
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Schwächen von `feature_importances_`
 
 + Sie werden aus den Trainingsdaten berechnet: Ein Merkmal, mit dem der Wald nur auswendig lernt, erscheint trotzdem wichtig <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6210,6 +6834,8 @@ print(wichtigkeit.head(5).round(3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## `permutation_importance` als robustere Alternative
 
 ```python
@@ -6232,6 +6858,8 @@ print(perm.round(3))
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Beide Verfahren im Vergleich
 
 ![](figs/t11_permutation_importance.png)
@@ -6239,6 +6867,8 @@ print(perm.round(3))
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Partial Dependence
 
 <div class="two-col">
@@ -6278,6 +6908,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Grenzen der Interpretation
 
 + **Zusammenhang ist keine Ursache.** Das Modell nutzt, was mit der Zielgröße zusammen auftritt. Ob eine Änderung des Merkmals die Zielgröße ändert, beantwortet es nicht <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6295,6 +6927,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Ausblick: SHAP und LIME
 
 | | SHAP | LIME |
@@ -6310,6 +6944,8 @@ plt.show()
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Ergebnisse für die Fachabteilung darstellen
 
 | Abschnitt im Ergebnisbericht | Inhalt |
@@ -6328,6 +6964,8 @@ plt.show()
 
 --
 
+<p class="eyebrow">Teil 10 · Praxisbeispiele und Interpretation von Modellen</p>
+
 ## Zusammenfassung
 
 + Derselbe Ablauf aus Spaltenwahl, Split, Pipeline, Cross-Validation und einmaligem Testset trägt Klassifikation, Regression und Clustering <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6339,11 +6977,17 @@ plt.show()
 ---
 
 <!-- .slide: data-background-color="#183b66" -->
-# Teil 11: Transfer in die Praxis
+<p class="kicker">Teil 11</p>
+
+# Transfer in die Praxis
+
+<div class="numeral">11</div>
 
 Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 
 --
+
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
 
 ## Was Sie in diesem Teil lernen
 
@@ -6356,6 +7000,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Rückblick: die Landkarte des Kurses
 
 ![](figs/d_t12_landkarte.png)
@@ -6367,6 +7013,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Checkliste vor dem ersten eigenen Modell
 
 | Punkt | Frage, die Sie beantworten können müssen |
@@ -6384,6 +7032,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Wann sich ML lohnt und wann nicht
 
 <div class="two-col">
@@ -6415,6 +7065,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 
 --
 
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Voraussetzungen für ein brauchbares Modell
 
 + Ein gutes Modell ist Teil eines größeren Ablaufs: Daten beschaffen, prüfen, aufbereiten, bewerten, betreiben. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6432,6 +7084,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Typische Fehler beim Einstieg
 
 | Fehler | Woran Sie ihn erkennen | Gegenmittel |
@@ -6447,6 +7101,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Personenbezogene und besonders schützenswerte Daten
 
 + Sobald sich Daten auf eine identifizierbare Person beziehen, gilt die **DSGVO**, auch für Auswertungen und Modelle im Notebook. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6458,6 +7114,8 @@ Vom Kursbeispiel zum ersten eigenen Modell mit eigenen Daten.
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Vom Notebook zum wiederholbaren Skript
 
 ```python
@@ -6488,6 +7146,8 @@ if __name__ == "__main__":
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Umgebung und Stand festhalten
 
 <div class="two-col">
@@ -6526,6 +7186,8 @@ git commit -m "Erstes Modell: Baseline + Random Forest"
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Ein erstes eigenes Projekt zuschneiden
 
 + **Klein anfangen:** eine Tabelle, eine Frage, ein Notebook. Kein Datenbankanschluss, kein Dashboard. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6544,6 +7206,8 @@ git commit -m "Erstes Modell: Baseline + Random Forest"
 --
 
 <!-- .slide: class="smaller" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Literatur und Lernpfad
 
 | Schritt | Titel | Wofür |
@@ -6557,6 +7221,8 @@ git commit -m "Erstes Modell: Baseline + Random Forest"
 
 --
 
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Zusammenfassung
 
 + Der Ablauf bleibt gleich: Daten prüfen, Baseline, einfaches Modell, passende Kennzahl, zurückgehaltene Testdaten, Interpretation. <!-- .element: class="fragment" data-fragment-index="1" -->
@@ -6567,6 +7233,8 @@ git commit -m "Erstes Modell: Baseline + Random Forest"
 --
 
 <!-- .slide: data-background-color="#183b66" -->
+<p class="eyebrow">Teil 11 · Transfer in die Praxis</p>
+
 ## Vielen Dank
 
 Dr.-Ing. Grigory Devadze
